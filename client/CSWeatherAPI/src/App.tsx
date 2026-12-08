@@ -72,6 +72,16 @@ const App = () => {
       document.documentElement.classList.remove("dark");
     }
   }, [theme]);
+  {/* Background colour for web app */}
+  useEffect(() => {
+    const themeColour = document.querySelector('meta[name="theme-color"]');
+
+    if (theme === "dark") {
+      themeColour?.setAttribute("content", "#0f172aCC");
+    } else {
+      themeColour?.setAttribute("content", "#f1f5f9CC")
+    }
+  }, [theme]);
 
   if ( isLocationLoading || isUVILoading || isWeatherLoading ) {
     return (
