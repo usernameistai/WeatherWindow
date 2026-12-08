@@ -7,6 +7,8 @@
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
+  "background_color": "#369edd",
+  "theme_color": "#369edd",
   "icons": [
     {
       "src": "/weather-window-192.png",
